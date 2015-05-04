@@ -1,4 +1,4 @@
-## Minutes May 4
+## Meeting Minutes May 4
 
 General Suggestions:
 - don't focus too much on exceptions
