@@ -1,3 +1,0 @@
-# Minutes
-
-May 4
