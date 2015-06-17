@@ -9,3 +9,7 @@ To find QR codes, use zbar, Python Image Library and SciPy
 
 
 ... any further module problems should be solvable with pip.
+
+To have scipy installed on windows, some further dependencies are needed. All you need is already included in those wheel files:
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/68tmfkay/scipy-0.15.1-cp27-none-win32.whl
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/68tmfkay/numpy-1.9.2+mkl-cp27-none-win32.whl
